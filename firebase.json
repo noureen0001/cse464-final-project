@@ -1,0 +1,38 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      { "source": "**", "destination": "/index.html" }
+    ]
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "campus-event-hub-cse464",
+          "appId": "1:785794398152:android:ebf0d4b2a4a5e4018af2fd",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "campus-event-hub-cse464",
+          "configurations": {
+            "android": "1:785794398152:android:ebf0d4b2a4a5e4018af2fd",
+            "ios": "1:785794398152:ios:6cae3f16cb6ce23d8af2fd",
+            "web": "1:785794398152:web:4fb5bfd7c1652a0a8af2fd"
+          }
+        }
+      }
+    }
+  }
+}

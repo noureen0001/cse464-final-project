@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "785794398152",
+    "project_id": "campus-event-hub-cse464",
+    "storage_bucket": "campus-event-hub-cse464.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785794398152:android:3573de1f0ec425e48af2fd",
+        "android_client_info": {
+          "package_name": "com.example.campus_event_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIWMBuYfUqF6Df6mEuc0BWAMnqvxYLJKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785794398152:android:ebf0d4b2a4a5e4018af2fd",
+        "android_client_info": {
+          "package_name": "com.example.eventnest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIWMBuYfUqF6Df6mEuc0BWAMnqvxYLJKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
